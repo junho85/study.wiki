@@ -1,3 +1,4 @@
+issue: https://github.com/junho85/study/issues/1
 ```
 brew install jenkins
 ```
